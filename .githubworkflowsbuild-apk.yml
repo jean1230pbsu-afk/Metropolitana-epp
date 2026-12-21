@@ -1,5 +1,4 @@
- name: Gerar APK Metropolitana
-
+name: Gerar APK Metropolitana
 on:
   workflow_dispatch:
   push:
